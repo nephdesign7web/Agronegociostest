@@ -30,6 +30,7 @@ import { SectionHeading } from "@/components/site/section-heading";
 import { ContactForm } from "@/components/site/contact-form";
 import { PROJECTS, BRANDS, WHATSAPP_URL, CONTACT } from "@/data/site";
 import heroImg from "@/assets/hero-home.jpg";
+import trayectoriaImg from "@/assets/trayectoria-natura506.jpg";
 import galeria1 from "@/assets/galeria-1.jpg";
 import galeria2 from "@/assets/galeria-2.jpg";
 import galeria3 from "@/assets/galeria-3.jpg";
@@ -96,14 +97,6 @@ const VALUE_BLOCKS = [
   { icon: Leaf, title: "Sostenibilidad", desc: "Prácticas responsables con el ambiente y las futuras generaciones." },
   { icon: Telescope, title: "Visión estratégica", desc: "Analizamos tendencias y mercados para asegurar proyección a largo plazo." },
   { icon: Handshake, title: "Red de colaboración", desc: "Productores, empresas, instituciones y aliados estratégicos." },
-];
-
-const TIMELINE = [
-  { year: "2000+", text: "Inicio de trayectoria en el sector agrícola." },
-  { year: "2005+", text: "Desarrollo de nuevos proyectos agrícolas." },
-  { year: "2012+", text: "Investigación en cultivos emergentes y superfoods." },
-  { year: "2014+", text: "Desarrollo comercial de nuevas iniciativas." },
-  { year: "Hoy", text: "Innovación, marcas y valor agregado con visión de futuro." },
 ];
 
 const VALUES = ["Innovación", "Compromiso", "Sostenibilidad", "Colaboración", "Integridad"];
