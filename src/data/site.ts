@@ -121,6 +121,7 @@ export const BRANDS: {
       "Mercado centroamericano",
     ],
     cta: "Conocer Natura 506 Guatemala",
+    url: "https://natura506.com/guatemala/",
   },
 ];
 
