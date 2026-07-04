@@ -28,6 +28,7 @@ import {
 import { Reveal } from "@/components/site/reveal";
 import { SectionHeading } from "@/components/site/section-heading";
 import { ContactForm } from "@/components/site/contact-form";
+import { ZoomableImage } from "@/components/site/zoomable-image";
 import { PROJECTS, BRANDS, WHATSAPP_URL, CONTACT } from "@/data/site";
 import heroImg from "@/assets/hero-home.jpg";
 import trayectoriaImg from "@/assets/trayectoria-natura506.jpg";
@@ -617,10 +618,10 @@ function Index() {
           </div>
 
           <Reveal delay={160} className="mt-14">
-            <img
+            <ZoomableImage
               src={trayectoriaImg}
               alt="Trayectoria de Agronegocios CR y Natura 506, línea de tiempo 2010-2026"
-              className="mx-auto w-full max-w-6xl rounded-3xl shadow-card-soft"
+              className="mx-auto max-w-6xl rounded-3xl shadow-card-soft"
             />
           </Reveal>
         </div>

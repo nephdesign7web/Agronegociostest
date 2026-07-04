@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { Reveal } from "@/components/site/reveal";
 import { SectionHeading } from "@/components/site/section-heading";
+import { ZoomableImage } from "@/components/site/zoomable-image";
 import { WHATSAPP_URL } from "@/data/site";
 import heroImg from "@/assets/hero-emprendedor.jpg";
 import trayectoriaImg from "@/assets/trayectoria-natura506.jpg";
@@ -92,13 +93,13 @@ function Page() {
             </Reveal>
           </div>
 
-          <Reveal delay={260} className="mx-auto mt-14 grid max-w-4xl grid-cols-3 gap-4">
+          <Reveal delay={260} className="mx-auto mt-14 grid max-w-4xl grid-cols-3 gap-2.5 sm:gap-4">
             {[
               { v: "+20 años", l: "de experiencia" },
               { v: "5", l: "proyectos estratégicos" },
               { v: "3", l: "marcas desarrolladas" },
             ].map((s) => (
-              <div key={s.l} className="rounded-2xl border border-primary-foreground/20 bg-primary-foreground/10 p-5 text-center backdrop-blur">
+              <div key={s.l} className="rounded-2xl border border-primary-foreground/20 bg-primary-foreground/10 p-3 text-center backdrop-blur sm:p-5">
                 <p className="font-display text-2xl font-semibold sm:text-3xl">{s.v}</p>
                 <p className="mt-1 text-xs text-primary-foreground/80 sm:text-sm">{s.l}</p>
               </div>
@@ -170,10 +171,10 @@ function Page() {
       <section className="bg-secondary/60 py-20 md:py-28">
         <div className="mx-auto w-full max-w-[1440px] px-5">
           <Reveal delay={120}>
-            <img
+            <ZoomableImage
               src={trayectoriaImg}
               alt="Trayectoria de Agronegocios CR y Natura 506, línea de tiempo 2010-2026"
-              className="mx-auto w-full rounded-3xl shadow-card-soft"
+              className="mx-auto rounded-3xl shadow-card-soft"
             />
           </Reveal>
         </div>
