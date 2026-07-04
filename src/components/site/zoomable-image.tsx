@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { X, ZoomIn } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -17,6 +18,11 @@ export function ZoomableImage({
   className?: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -48,31 +54,33 @@ export function ZoomableImage({
         </span>
       </button>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm"
-          onClick={() => setOpen(false)}
-        >
-          <button
-            type="button"
-            aria-label="Cerrar"
-            onClick={() => setOpen(false)}
-            className="absolute right-4 top-4 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20"
-          >
-            <X className="h-5 w-5" />
-          </button>
+      {open && mounted &&
+        createPortal(
           <div
-            className="h-full w-full overflow-auto p-4"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm"
+            onClick={() => setOpen(false)}
           >
-            <img
-              src={src}
-              alt={alt}
-              className="mx-auto min-w-[900px] max-w-none rounded-xl sm:min-w-0 sm:w-full sm:max-w-5xl"
-            />
-          </div>
-        </div>
-      )}
+            <button
+              type="button"
+              aria-label="Cerrar"
+              onClick={() => setOpen(false)}
+              className="absolute right-4 top-4 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20"
+            >
+              <X className="h-5 w-5" />
+            </button>
+            <div
+              className="h-full w-full overflow-auto p-4"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <img
+                src={src}
+                alt={alt}
+                className="mx-auto min-w-[900px] max-w-none rounded-xl sm:min-w-0 sm:w-full sm:max-w-5xl"
+              />
+            </div>
+          </div>,
+          document.body,
+        )}
     </>
   );
 }

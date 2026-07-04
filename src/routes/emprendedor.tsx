@@ -65,7 +65,7 @@ function Page() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/65 to-primary/30" />
         </div>
-        <div className="container-page relative py-24 text-primary-foreground md:py-32">
+        <div className="container-page relative py-14 text-primary-foreground sm:py-20 md:py-32">
           <div className="mx-auto max-w-3xl text-center">
             <Reveal>
               <span className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] backdrop-blur">
@@ -97,7 +97,7 @@ function Page() {
             </Reveal>
           </div>
 
-          <Reveal delay={260} className="mx-auto mt-14 grid max-w-4xl grid-cols-3 gap-2.5 sm:gap-4">
+          <Reveal delay={260} className="mx-auto mt-9 grid max-w-4xl grid-cols-3 gap-2.5 sm:mt-14 sm:gap-4">
             {[
               { v: "+20 años", l: "de experiencia" },
               { v: "5", l: "proyectos estratégicos" },
