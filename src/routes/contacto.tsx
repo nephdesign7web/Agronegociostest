@@ -171,8 +171,8 @@ function Page() {
             <Reveal delay={160}>
               <div className="overflow-hidden rounded-3xl border border-border/70 shadow-card-soft">
                 <iframe
-                  title="Mapa La Uruca, San José"
-                  src="https://www.google.com/maps?q=La+Uruca,San+Jose,Costa+Rica&output=embed"
+                  title="Mapa San Sebastián, San José"
+                  src="https://www.google.com/maps?q=San+Sebastian,San+Jose,Costa+Rica&output=embed"
                   loading="lazy"
                   className="block h-64 w-full border-0"
                   referrerPolicy="no-referrer-when-downgrade"

@@ -38,7 +38,7 @@ const FAQS = [
   },
   {
     q: "¿Dónde está ubicada la empresa?",
-    a: "Estamos ubicados en La Uruca, San José, Costa Rica.",
+    a: "Estamos ubicados en San José, San Sebastián. 25mts norte de McDonald's.",
   },
   {
     q: "¿Dónde puedo encontrar sus productos?",
