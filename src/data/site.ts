@@ -7,7 +7,7 @@ export const WHATSAPP_URL = "https://wa.me/50688487426";
 
 export const CONTACT = {
   address: "La Uruca, San José, Costa Rica",
-  phones: ["+506 2221-0269", "+506 4032-9098"],
+  phones: ["+506 8516-3046", "+506 4032-9098"],
   whatsapp: "+506 8848-7426",
   email: "info@agronegocioscr.com",
   hours: "Lunes a viernes · 8:00 a.m. – 5:00 p.m.",
