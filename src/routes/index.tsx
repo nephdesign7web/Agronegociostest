@@ -591,45 +591,38 @@ function Index() {
       {/* FOUNDER + TIMELINE */}
       <section className="bg-secondary/40 py-20 md:py-28">
         <div className="container-page">
-          <div className="grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-            {/* LEFT — intro */}
-            <div className="lg:sticky lg:top-24">
-              <SectionHeading
-                eyebrow="Conoce al fundador"
-                title="*Pasión* y experiencia."
-                description="Más de dos décadas dedicadas a la investigación, los proyectos agroindustriales y los productos naturales — con una visión enfocada en la innovación y la sostenibilidad."
-              />
-              <Reveal delay={100}>
-                <div className="mt-10 flex items-baseline gap-4">
-                  <span className="font-display text-5xl font-semibold leading-none text-accent sm:text-6xl">
-                    20<span className="text-accent/60">+</span>
-                  </span>
-                  <span className="text-sm font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                    años de trayectoria
-                  </span>
-                </div>
-                <Link
-                  to="/emprendedor"
-                  className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-primary/80"
-                >
-                  Conoce al emprendedor <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Reveal>
-            </div>
-
-            {/* RIGHT — trayectoria minimal list */}
-            <ol className="relative space-y-10 border-l border-border pl-8">
-              {TIMELINE.map((t, i) => (
-                <Reveal as="li" key={t.year} delay={i * 70} className="relative">
-                  <span className="absolute -left-[37px] top-2 h-2.5 w-2.5 rounded-full bg-accent ring-4 ring-secondary/40" />
-                  <p className="font-display text-3xl font-semibold text-primary">{t.year}</p>
-                  <p className="mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">
-                    {t.text}
-                  </p>
-                </Reveal>
-              ))}
-            </ol>
+          <div className="mx-auto max-w-2xl text-center">
+            <SectionHeading
+              eyebrow="Conoce al fundador"
+              title="*Pasión* y experiencia."
+              description="Más de dos décadas dedicadas a la investigación, los proyectos agroindustriales y los productos naturales — con una visión enfocada en la innovación y la sostenibilidad."
+              align="center"
+            />
+            <Reveal delay={100}>
+              <div className="mt-10 flex items-baseline justify-center gap-4">
+                <span className="font-display text-5xl font-semibold leading-none text-accent sm:text-6xl">
+                  20<span className="text-accent/60">+</span>
+                </span>
+                <span className="text-sm font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                  años de trayectoria
+                </span>
+              </div>
+              <Link
+                to="/emprendedor"
+                className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-primary/80"
+              >
+                Conoce al emprendedor <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Reveal>
           </div>
+
+          <Reveal delay={160} className="mt-14">
+            <img
+              src={trayectoriaImg}
+              alt="Trayectoria de Agronegocios CR y Natura 506, línea de tiempo 2010-2026"
+              className="mx-auto w-full max-w-6xl rounded-3xl shadow-card-soft"
+            />
+          </Reveal>
         </div>
       </section>
 
