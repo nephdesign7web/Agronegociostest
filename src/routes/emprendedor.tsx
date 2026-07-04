@@ -52,12 +52,17 @@ const AREAS = [
 ];
 
 const TIMELINE = [
-  { year: "2000+", text: "Inicio de trayectoria en el sector agrícola." },
-  { year: "2005+", text: "Participación en proyectos de innovación y desarrollo productivo." },
-  { year: "2010+", text: "Exploración de nuevos cultivos y oportunidades de mercado." },
-  { year: "2012+", text: "Investigación aplicada en cultivos emergentes." },
-  { year: "2014+", text: "Desarrollo comercial de nuevas iniciativas agrícolas." },
-  { year: "Hoy", text: "Impulsando proyectos, marcas y oportunidades sostenibles." },
+  { year: "2010", text: "Nacimiento de Agronegocios Costa Rica." },
+  { year: "2013", text: "Exploración de proyectos agros como ideas de negocio." },
+  { year: "2014 – 2018", text: "Visión de valor agregado: inversión en maquinaria y equipo." },
+  {
+    year: "2019",
+    text: "Nace la marca Natura 506: alimentación wellness, cosmética natural y suplementos naturales.",
+  },
+  { year: "2021 – 2022", text: "Introducción al mercado y desarrollo de productos." },
+  { year: "2023 – 2024", text: "Posicionamiento en Costa Rica." },
+  { year: "2025", text: "Nuevo laboratorio y fortalecimiento comercial." },
+  { year: "2026", text: "Expansión regional a Guatemala." },
 ];
 
 function Page() {
