@@ -168,12 +168,12 @@ function Page() {
       </section>
 
       <section className="bg-secondary/60 py-20 md:py-28">
-        <div className="container-page">
+        <div className="mx-auto w-full max-w-[1440px] px-5">
           <Reveal delay={120}>
             <img
               src={trayectoriaImg}
               alt="Trayectoria de Agronegocios CR y Natura 506, línea de tiempo 2010-2026"
-              className="mx-auto w-full max-w-5xl rounded-3xl shadow-card-soft"
+              className="mx-auto w-full rounded-3xl shadow-card-soft"
             />
           </Reveal>
         </div>
