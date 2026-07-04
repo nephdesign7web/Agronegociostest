@@ -2,7 +2,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ProjectPageTemplate } from "@/components/site/project-page-template";
 import { PROJECT_CONTENT, type ProjectSlug } from "@/data/site";
 
-const VALID: ProjectSlug[] = ["sacha-inchi", "higuerilla", "moringa", "cacao", "luffa"];
+const VALID: ProjectSlug[] = ["sacha-inchi", "higuerilla", "moringa", "cacao"];
 
 function isProjectSlug(slug: string): slug is ProjectSlug {
   return (VALID as string[]).includes(slug);

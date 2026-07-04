@@ -2,7 +2,6 @@ import sachaImg from "@/assets/crop-sacha-inchi.jpg";
 import higuerillaImg from "@/assets/crop-higuerilla.jpg";
 import moringaImg from "@/assets/crop-moringa.jpg";
 import cacaoImg from "@/assets/crop-cacao.jpg";
-import luffaImg from "@/assets/crop-luffa.jpg";
 
 export const WHATSAPP_URL = "https://wa.me/50688487426";
 
@@ -18,8 +17,7 @@ export type ProjectSlug =
   | "sacha-inchi"
   | "higuerilla"
   | "moringa"
-  | "cacao"
-  | "luffa";
+  | "cacao";
 
 export type ProjectCard = {
   slug: ProjectSlug;
@@ -52,12 +50,6 @@ export const PROJECTS: ProjectCard[] = [
     name: "Cacao",
     short: "Productos con identidad y valor agregado para mercados especiales.",
     image: cacaoImg,
-  },
-  {
-    slug: "luffa",
-    name: "Luffa",
-    short: "Alternativa natural para productos ecológicos y sostenibles.",
-    image: luffaImg,
   },
 ];
 
@@ -320,46 +312,5 @@ export const PROJECT_CONTENT: Record<ProjectSlug, ProjectContent> = {
     ctaTitle: "¿Desea desarrollar productos con valor agregado a partir del Cacao?",
     ctaText:
       "Conversemos sobre cómo convertir este cultivo en una oportunidad comercial diferenciada.",
-  },
-  luffa: {
-    slug: "luffa",
-    name: "Luffa",
-    heroTitle: "Una alternativa natural para productos ecológicos y sostenibles.",
-    heroSubtitle:
-      "La luffa es un recurso vegetal renovable con aplicaciones en productos ecológicos, cuidado personal y soluciones amigables con el ambiente.",
-    image: luffaImg,
-    band: ["Recurso natural", "Producto ecológico", "Economía circular", "Sostenibilidad"],
-    overviewTitle: "¿Qué es la Luffa?",
-    overviewParagraphs: [
-      "La luffa es una planta cuyo fruto seco se utiliza como fibra natural para productos de limpieza, exfoliación, cuidado personal y alternativas ecológicas al plástico.",
-      "Su potencial la convierte en una opción atractiva para desarrollar productos sostenibles orientados a consumidores conscientes.",
-    ],
-    experienceTitle: "Explorando alternativas naturales para nuevos mercados.",
-    experienceParagraphs: [
-      "Agronegocios CR promueve proyectos que aprovechan recursos naturales renovables como la luffa para crear productos ecológicos, sostenibles y con valor agregado.",
-    ],
-    benefits: [
-      { title: "Recurso natural renovable", description: "Fibra vegetal biodegradable y ecológica." },
-      { title: "Alternativa al plástico", description: "Sustituye productos sintéticos de uso cotidiano." },
-      { title: "Mercado sostenible", description: "Alta demanda de productos ecofriendly." },
-      { title: "Valor agregado", description: "Permite crear productos terminados diferenciados." },
-      { title: "Cuidado personal", description: "Aplicaciones en exfoliación y limpieza natural." },
-      { title: "Economía circular", description: "Aprovechamiento responsable de recursos vegetales." },
-    ],
-    applications: [
-      { title: "Cuidado personal", description: "Esponjas exfoliantes y productos naturales." },
-      { title: "Limpieza ecológica", description: "Alternativas vegetales para limpieza del hogar." },
-      { title: "Productos sostenibles", description: "Desarrollo de líneas ecofriendly." },
-      { title: "Regalos y comercio verde", description: "Productos para consumidores conscientes." },
-    ],
-    impact: [
-      { title: "Reducción de plástico", description: "Alternativas naturales a productos sintéticos." },
-      { title: "Sostenibilidad", description: "Uso de materiales renovables y biodegradables." },
-      { title: "Innovación comercial", description: "Productos ecológicos diferenciados." },
-      { title: "Oportunidad productiva", description: "Nuevo nicho para productores y emprendedores." },
-    ],
-    ctaTitle: "¿Desea conocer más sobre el potencial de la Luffa?",
-    ctaText:
-      "Conversemos sobre cómo este recurso natural puede transformarse en productos ecológicos de valor agregado.",
   },
 };

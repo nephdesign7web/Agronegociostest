@@ -21,7 +21,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/proyectos/higuerilla", changefreq: "monthly", priority: "0.8" },
           { path: "/proyectos/moringa", changefreq: "monthly", priority: "0.8" },
           { path: "/proyectos/cacao", changefreq: "monthly", priority: "0.8" },
-          { path: "/proyectos/luffa", changefreq: "monthly", priority: "0.8" },
           { path: "/marcas", changefreq: "monthly", priority: "0.8" },
           { path: "/preguntas-frecuentes", changefreq: "monthly", priority: "0.6" },
           { path: "/contacto", changefreq: "yearly", priority: "0.7" },

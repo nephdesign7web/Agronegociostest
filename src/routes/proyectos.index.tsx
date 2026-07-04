@@ -11,7 +11,7 @@ export const Route = createFileRoute("/proyectos/")({
       {
         name: "description",
         content:
-          "Conoce los cultivos y proyectos que desarrollamos: Sacha Inchi, Higuerilla, Moringa, Cacao y Luffa.",
+          "Conoce los cultivos y proyectos que desarrollamos: Sacha Inchi, Higuerilla, Moringa y Cacao.",
       },
       { property: "og:title", content: "Proyectos — Agronegocios CR" },
       {
