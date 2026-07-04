@@ -1,6 +1,6 @@
 import { WhatsAppIcon } from "@/components/icons/whatsapp-icon";
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Linkedin, Youtube, Mail, MapPin, Phone } from "lucide-react";
+import { Facebook, Instagram, Youtube, Mail, MapPin, Phone } from "lucide-react";
 import { Logo } from "./logo";
 import { CONTACT, PROJECTS, BRANDS, WHATSAPP_URL } from "@/data/site";
 
@@ -17,14 +17,15 @@ export function SiteFooter() {
           </p>
           <div className="mt-6 flex items-center gap-2">
             {[
-              { Icon: Facebook, label: "Facebook" },
-              { Icon: Instagram, label: "Instagram" },
-              { Icon: Linkedin, label: "LinkedIn" },
-              { Icon: Youtube, label: "YouTube" },
-            ].map(({ Icon, label }) => (
+              { Icon: Facebook, label: "Facebook", href: "https://www.facebook.com/agronegocioscr/" },
+              { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/natura506cr/" },
+              { Icon: Youtube, label: "YouTube", href: "https://www.youtube.com/@natura5068" },
+            ].map(({ Icon, label, href }) => (
               <a
                 key={label}
-                href="#"
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={label}
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary-foreground/10 transition-colors hover:bg-primary-foreground/20"
               >
