@@ -6,7 +6,7 @@ import cacaoImg from "@/assets/crop-cacao.jpg";
 export const WHATSAPP_URL = "https://wa.me/50688487426";
 
 export const CONTACT = {
-  address: "La Uruca, San José, Costa Rica",
+  address: "San José, San Sebastián. 25mts norte de McDonald's",
   phones: ["+506 8516-3046", "+506 4032-9098"],
   whatsapp: "+506 8848-7426",
   email: "info@agronegocioscr.com",
