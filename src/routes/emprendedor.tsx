@@ -18,6 +18,7 @@ import { Reveal } from "@/components/site/reveal";
 import { SectionHeading } from "@/components/site/section-heading";
 import { WHATSAPP_URL } from "@/data/site";
 import heroImg from "@/assets/hero-emprendedor.jpg";
+import trayectoriaImg from "@/assets/trayectoria-natura506.jpg";
 
 export const Route = createFileRoute("/emprendedor")({
   head: () => ({
@@ -49,20 +50,6 @@ const AREAS = [
   { icon: Sprout, title: "Emprendimiento agrícola" },
   { icon: Compass, title: "Investigación y desarrollo" },
   { icon: Store, title: "Creación de marcas y productos" },
-];
-
-const TIMELINE = [
-  { year: "2010", text: "Nacimiento de Agronegocios Costa Rica." },
-  { year: "2013", text: "Exploración de proyectos agros como ideas de negocio." },
-  { year: "2014 – 2018", text: "Visión de valor agregado: inversión en maquinaria y equipo." },
-  {
-    year: "2019",
-    text: "Nace la marca Natura 506: alimentación wellness, cosmética natural y suplementos naturales.",
-  },
-  { year: "2021 – 2022", text: "Introducción al mercado y desarrollo de productos." },
-  { year: "2023 – 2024", text: "Posicionamiento en Costa Rica." },
-  { year: "2025", text: "Nuevo laboratorio y fortalecimiento comercial." },
-  { year: "2026", text: "Expansión regional a Guatemala." },
 ];
 
 function Page() {
@@ -182,23 +169,12 @@ function Page() {
 
       <section className="bg-secondary/60 py-20 md:py-28">
         <div className="container-page">
-          <SectionHeading
-            eyebrow="Línea de tiempo"
-            title="Construyendo *oportunidades*."
-            align="center"
-          />
-          <Reveal delay={120} className="mt-14">
-            <ol className="relative mx-auto max-w-3xl space-y-7 border-l-2 border-dashed border-accent/40 pl-8">
-              {TIMELINE.map((t) => (
-                <li key={t.year} className="relative">
-                  <span className="absolute -left-[42px] top-1 grid h-8 w-8 place-items-center rounded-full bg-primary text-primary-foreground shadow-card-soft">
-                    <Sprout className="h-4 w-4" />
-                  </span>
-                  <p className="font-display text-xl font-semibold text-primary">{t.year}</p>
-                  <p className="mt-1 text-base leading-relaxed text-muted-foreground">{t.text}</p>
-                </li>
-              ))}
-            </ol>
+          <Reveal delay={120}>
+            <img
+              src={trayectoriaImg}
+              alt="Trayectoria de Agronegocios CR y Natura 506, línea de tiempo 2010-2026"
+              className="mx-auto w-full max-w-5xl rounded-3xl shadow-card-soft"
+            />
           </Reveal>
         </div>
       </section>
