@@ -14,7 +14,11 @@ import {
   Bike,
   FlaskConical,
   Flower2,
+  Globe,
   PawPrint,
+  Pill,
+  Salad,
+  Sparkles,
   Sprout,
   Target,
   Telescope,
@@ -101,6 +105,28 @@ const VALUE_BLOCKS = [
 ];
 
 const VALUES = ["Innovación", "Compromiso", "Sostenibilidad", "Colaboración", "Integridad"];
+
+const PROPOSITO_PILARES = [
+  { icon: Salad, label: "Alimentos saludables" },
+  { icon: Flower2, label: "Cosméticos naturales" },
+  { icon: Pill, label: "Suplementos de calidad" },
+];
+
+function BanderaCR() {
+  return (
+    <span
+      role="img"
+      aria-label="Bandera de Costa Rica"
+      className="ml-1 inline-flex h-3.5 w-5 shrink-0 flex-col overflow-hidden rounded-[3px] align-[-2px] ring-1 ring-white/40"
+    >
+      <span className="flex-1 bg-[#002b7f]" />
+      <span className="flex-1 bg-white" />
+      <span className="flex-[2] bg-[#ce1126]" />
+      <span className="flex-1 bg-white" />
+      <span className="flex-1 bg-[#002b7f]" />
+    </span>
+  );
+}
 
 const GALLERY = [galeria1, galeria2, galeria3, galeria4, galeria5, galeria6];
 
@@ -657,6 +683,54 @@ function Index() {
               </article>
             </Reveal>
           ))}
+
+          {/* PROPÓSITO */}
+          <Reveal delay={270} className="lg:col-span-3">
+            <article className="gradient-hero relative isolate mt-2 overflow-hidden rounded-[2rem] px-6 py-14 text-primary-foreground shadow-elevated sm:px-12 md:py-16 lg:px-16 lg:py-20">
+              <div aria-hidden className="pointer-events-none absolute -right-24 -top-28 -z-10 h-80 w-80 rounded-full bg-accent/30 blur-3xl" />
+              <div aria-hidden className="pointer-events-none absolute -bottom-36 -left-20 -z-10 h-96 w-96 rounded-full bg-accent-soft/15 blur-3xl" />
+              <Leaf aria-hidden className="pointer-events-none absolute -bottom-16 -right-10 -z-10 h-72 w-72 rotate-12 text-primary-foreground/[0.05] sm:h-96 sm:w-96" />
+              <span aria-hidden className="pointer-events-none absolute left-4 top-0 -z-10 select-none font-display text-[10rem] font-bold leading-none text-accent/20 sm:left-10 sm:text-[14rem]">
+                “
+              </span>
+
+              <div className="mx-auto max-w-4xl text-center">
+                <span className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-accent-soft">
+                  <Sparkles className="h-3.5 w-3.5" /> Nuestro propósito
+                </span>
+                <blockquote className="mt-7 font-display text-xl font-medium leading-relaxed sm:text-2xl lg:text-[1.9rem] lg:leading-[1.45]">
+                  <span className="font-semibold text-accent">Agregar valor</span> a la producción agrícola de Costa Rica
+                  transformándola en alimentos saludables, cosméticos naturales y suplementos de calidad, elaborados bajo
+                  buenas prácticas y de forma responsable con el ambiente, para contribuir a la salud y el bienestar de
+                  nuestros clientes,{" "}
+                  <span className="font-semibold text-accent">desde Costa Rica al mundo.</span>
+                </blockquote>
+                <div aria-hidden className="mx-auto mt-8 h-1 w-20 rounded-full bg-accent" />
+              </div>
+
+              <ul className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 lg:grid-cols-4">
+                {PROPOSITO_PILARES.map(({ icon: Icon, label }) => (
+                  <li
+                    key={label}
+                    className="flex flex-col items-center gap-2.5 rounded-2xl border border-primary-foreground/15 bg-primary-foreground/[0.07] px-3 py-4 text-center backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-accent/60 hover:bg-primary-foreground/[0.12] sm:flex-row sm:gap-3 sm:px-4 sm:py-3.5 sm:text-left"
+                  >
+                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-accent text-accent-foreground">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <span className="text-sm font-semibold leading-tight">{label}</span>
+                  </li>
+                ))}
+                <li className="flex flex-col items-center gap-2.5 rounded-2xl border border-accent/50 bg-accent/15 px-3 py-4 text-center backdrop-blur transition duration-300 hover:-translate-y-1 hover:bg-accent/25 sm:flex-row sm:gap-3 sm:px-4 sm:py-3.5 sm:text-left">
+                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary-foreground text-primary">
+                    <Globe className="h-5 w-5" />
+                  </span>
+                  <span className="text-sm font-semibold leading-tight">
+                    Desde Costa Rica al mundo <BanderaCR />
+                  </span>
+                </li>
+              </ul>
+            </article>
+          </Reveal>
         </div>
       </section>
 
